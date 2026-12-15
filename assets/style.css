@@ -475,6 +475,16 @@ details.certificacion[open] summary::after {
     background: #0b5ed7;
 }
 
+/* Nota de la demo */
+.nota-demo {
+    margin-top: 0.75rem;
+    padding: 0.6rem 0.8rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    border-left: 3px solid #7c3aed; /* o el color principal de tu portafolio */
+    background-color: rgba(124, 58, 237, 0.08);
+    border-radius: 0 6px 6px 0;
+}
 /* ==============================
    CONTACTO
    ============================== */
